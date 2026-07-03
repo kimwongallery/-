@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Gallery</title>
+    <style>
+        body { margin: 0; padding: 10px; background: #111; }
+        .gallery { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); 
+            gap: 6px; 
+        }
+        .gallery img { 
+            width: 100%; height: 110px; object-fit: cover; 
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery">
+        <script>
+            // 업로드하신 파일명들을 여기에 정확히 입력했습니다.
+            const files = [
+                "IMG_4876.jpeg", "IMG_4883.jpeg", "IMG_4287.png", 
+                "IMG_4893.jpeg", "IMG_4894.jpeg", "IMG_4895.jpeg", 
+                "IMG_4896.jpeg", "IMG_4897.jpeg", "IMG_4875.png", 
+                "IMG_4900.jpeg", "IMG_4901.jpeg", "IMG_4902.jpeg", 
+                "IMG_4881.jpeg", "IMG_4861.png", "IMG_4880.jpeg", 
+                "IMG_4879.jpeg", "IMG_4878.jpeg", "IMG_4877.jpeg"
+            ];
+
+            files.forEach(file => {
+                document.write(`<img src="${file}" alt="사진">`);
+            });
+        </script>
+    </div>
+</body>
+</html>
